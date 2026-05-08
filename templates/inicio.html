@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Colegio Remington</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="header-main">
+        <div class="header-top">
+            <div class="logo-container">
+                <img src="../imagenes/758ec8dd-095b-441b-857f-9461e30535af-removebg-preview.png" alt="Logo Colegio Remington" class="logo">
+                <div class="school-info">
+                    <h2>Colegio Remington</h2>
+                    <p>Formando con Orden, Alegría y Trabajo</p>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="../index.html" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="eventos.html" class="nav-link"><i class="fas fa-calendar"></i> Eventos</a></li>
+                <li><a href="noticias.html" class="nav-link"><i class="fas fa-newspaper"></i> Noticias</a></li>
+                <li><a href="valores.html" class="nav-link"><i class="fas fa-heart"></i> Valores</a></li>
+                <li><a href="inscripciones.html" class="nav-link"><i class="fas fa-pen-fancy"></i> Inscripciones</a></li>
+                <li><a href="contacto.html" class="nav-link"><i class="fas fa-envelope"></i> Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 600px;">
+            <div class="hero-content">
+                <h1><i class="fas fa-book-open"></i> Sección Informativa</h1>
+                <p class="hero-subtitle">Bienvenido al portal de contenidos del Colegio Remington</p>
+                <p style="font-size: 1.1rem; margin-top: 1.5rem; opacity: 0.95;">
+                    Aquí encontrarás información completa sobre eventos, noticias, valores institucionales y el proceso de inscripción.
+                </p>
+                <div class="hero-buttons" style="margin-top: 2rem;">
+                    <a href="eventos.html" class="btn btn-primary"><i class="fas fa-calendar"></i> Ver Eventos</a>
+                    <a href="noticias.html" class="btn btn-secondary"><i class="fas fa-newspaper"></i> Últimas Noticias</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" style="background: var(--light-bg);">
+            <h2>Navegación Rápida</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem; text-align: center; color: #666;">
+                Desde aquí puedes acceder a toda la información importante sobre:
+            </p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                <a href="eventos.html" style="text-decoration: none; cursor: pointer;"
+                   onmouseover="this.style.transform='scale(1.05)'"
+                   onmouseout="this.style.transform='scale(1)'">
+                    <div style="background: white; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: all 0.3s ease; border-top: 4px solid #667eea;">
+                        <i class="fas fa-calendar" style="font-size: 2.5rem; color: #667eea; margin-bottom: 1rem;"></i>
+                        <h3 style="color: #003366; margin-bottom: 0.5rem;">Próximos Eventos</h3>
+                        <p style="color: #666;">Calendario actualizado de actividades académicas y festividades del colegio.</p>
+                    </div>
+                </a>
+
+                <a href="noticias.html" style="text-decoration: none; cursor: pointer;"
+                   onmouseover="this.style.transform='scale(1.05)'"
+                   onmouseout="this.style.transform='scale(1)'">
+                    <div style="background: white; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: all 0.3s ease; border-top: 4px solid #f093fb;">
+                        <i class="fas fa-newspaper" style="font-size: 2.5rem; color: #f093fb; margin-bottom: 1rem;"></i>
+                        <h3 style="color: #003366; margin-bottom: 0.5rem;">Noticias Recientes</h3>
+                        <p style="color: #666;">Mantente informado de los últimos logros, eventos y actividades de la institución.</p>
+                    </div>
+                </a>
+
+                <a href="valores.html" style="text-decoration: none; cursor: pointer;"
+                   onmouseover="this.style.transform='scale(1.05)'"
+                   onmouseout="this.style.transform='scale(1)'">
+                    <div style="background: white; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: all 0.3s ease; border-top: 4px solid #43e97b;">
+                        <i class="fas fa-heart" style="font-size: 2.5rem; color: #43e97b; margin-bottom: 1rem;"></i>
+                        <h3 style="color: #003366; margin-bottom: 0.5rem;">Nuestros Valores</h3>
+                        <p style="color: #666;">Conoce la filosofía institucional que nos guía: Orden, Alegría y Trabajo.</p>
+                    </div>
+                </a>
+
+                <a href="inscripciones.html" style="text-decoration: none; cursor: pointer;"
+                   onmouseover="this.style.transform='scale(1.05)'"
+                   onmouseout="this.style.transform='scale(1)'">
+                    <div style="background: white; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: all 0.3s ease; border-top: 4px solid #fa709a;">
+                        <i class="fas fa-pen-fancy" style="font-size: 2.5rem; color: #fa709a; margin-bottom: 1rem;"></i>
+                        <h3 style="color: #003366; margin-bottom: 0.5rem;">Inscripciones</h3>
+                        <p style="color: #666;">Proceso paso a paso, costos, becas y toda la información para inscribirse.</p>
+                    </div>
+                </a>
+
+                <a href="contacto.html" style="text-decoration: none; cursor: pointer;"
+                   onmouseover="this.style.transform='scale(1.05)'"
+                   onmouseout="this.style.transform='scale(1)'">
+                    <div style="background: white; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: all 0.3s ease; border-top: 4px solid #FFB800;">
+                        <i class="fas fa-envelope" style="font-size: 2.5rem; color: #FFB800; margin-bottom: 1rem;"></i>
+                        <h3 style="color: #003366; margin-bottom: 0.5rem;">Contacto</h3>
+                        <p style="color: #666;">Formulario de contacto, información de oficinas y departamentos especializados.</p>
+                    </div>
+                </a>
+
+                <a href="../index.html" style="text-decoration: none; cursor: pointer;"
+                   onmouseover="this.style.transform='scale(1.05)'"
+                   onmouseout="this.style.transform='scale(1)'">
+                    <div style="background: white; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: all 0.3s ease; border-top: 4px solid #4facfe;">
+                        <i class="fas fa-arrow-left" style="font-size: 2.5rem; color: #4facfe; margin-bottom: 1rem;"></i>
+                        <h3 style="color: #003366; margin-bottom: 0.5rem;">Portada Principal</h3>
+                        <p style="color: #666;">Regresa a la página principal con información general del colegio.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 60px 20px;">
+            <div class="container">
+                <h2 style="color: white; text-align: center; margin-bottom: 2rem;">¿Por qué elegir Colegio Remington?</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-star" style="font-size: 2rem; margin-bottom: 1rem;"></i>
+                        <h4>Excelencia Académica</h4>
+                        <p style="opacity: 0.9;">Programas educativos actualizados y docentes altamente capacitados.</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-heart-pulse" style="font-size: 2rem; margin-bottom: 1rem;"></i>
+                        <h4>Formación Integral</h4>
+                        <p style="opacity: 0.9;">Desarrollo académico, emocional, social y físico de nuestros estudiantes.</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-users" style="font-size: 2rem; margin-bottom: 1rem;"></i>
+                        <h4>Comunidad Fuerte</h4>
+                        <p style="opacity: 0.9;">Ambiente seguro, incluyente y dedidado al bienestar de todos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" style="text-align: center; background: var(--light-bg);">
+            <h2>Te invitamos a explorar</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem; color: #666;">
+                Navega por nuestro portal y descubre todo lo que el Colegio Remington tiene para ofrecerte.
+            </p>
+            <a href="../index.html" class="btn btn-primary-large"><i class="fas fa-arrow-right"></i> Ver Página Principal</a>
+        </section>
+    </main>
+
+    <footer class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Colegio Remington</h4>
+                    <p>Institución educativa dedicada a la formación integral de estudiantes comprometidos con la excelencia.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="eventos.html">Eventos</a></li>
+                        <li><a href="inscripciones.html">Inscripciones</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-phone"></i> +52 (669) 116-1289</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Av Óscar Pérez Escobosa 10, Real del Valle, 82124 Mazatlán, Sin.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1B1AWsTjvC/?mibextid=wwXIfr"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/col_remington?s=11"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/colegioremington?igsh=MWswOWN6cWZ3ZzIyNA=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@colegioremington33?si=jA8fo1pZ-Si2qR9s"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Colegio Remington. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
